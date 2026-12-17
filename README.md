@@ -12,3 +12,5 @@
 | Unit 3 | Q3.1 | Q3.2 |
 | Unit 4 | Q4.1 | Q4.2 |
 | Unit 5 | Q5.1 | Q5.2 |
+
+## The supporting output files such as .txt, .csv, .json, .xml, .html and .png are included in their respective unit folders.
